@@ -1,0 +1,1 @@
+If you are new to TruJS [Start Here](../wiki/Start-Here).
